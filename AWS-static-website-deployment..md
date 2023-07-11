@@ -1,4 +1,4 @@
-# Welcome to the deploying-static-website-aws wiki!
+Deploying-static-website-aws via console.
 
 The goal of this project is to deploy a static website on AWS using a two-tier infrastructure architecture, with an Application Load Balancer (ALB) distributing traffic to web servers located in private subnets. The website will be deployed using an Auto Scaling Group (ASG) with a custom template for scalability. An A record in Route 53 will be used to map the website's URL with an existing domain, and an SSL certificate has already been generated for secure communication. Here's an overview of the steps involved:
 
