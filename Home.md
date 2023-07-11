@@ -2,6 +2,9 @@
 
 The goal of this project is to deploy a static website on AWS using a two-tier infrastructure architecture, with an Application Load Balancer (ALB) distributing traffic to web servers located in private subnets. The website will be deployed using an Auto Scaling Group (ASG) with a custom template for scalability. An A record in Route 53 will be used to map the website's URL with an existing domain, and an SSL certificate has already been generated for secure communication. Here's an overview of the steps involved:
 
+<img width="729" alt="Screenshot 2023-07-11 at 08 05 44" src="https://github.com/tinashem-hub/deploying-static-website-aws/assets/62337915/3fbf039b-3d60-4bf9-a363-253a046e6a2b">
+
+
 1. Create VPC: Start by creating a new Virtual Private Cloud (VPC) to house your infrastructure. Define two public subnets and two private subnets within the VPC. Public subnets will be used for the ALB, and private subnets will host the web servers.
 
 2. Create Security Groups: Set up security groups for the ALB and web servers. Configure inbound rules to allow HTTP and HTTPS traffic for the ALB, and only allow necessary traffic (e.g., SSH for administration) for the web servers.
