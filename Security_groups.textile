@@ -3,16 +3,19 @@
 3 Security groups
 
 1. ALB security group
-Inbound Rule - Allow port 443 from 0.0.0.0/0
-             - Allow port 80 from 0.0.0.0/0
+Inbound Rule 
+- Allow port 443 from 0.0.0.0/0
+- Allow port 80 from 0.0.0.0/0
 
 2. SSH Security group
-Inbound Rule - Allow port 22 from my IP
+Inbound Rule 
+- Allow port 22 from my IP
 
 3. Webserver Group
-Inbound Rule - Allow port 443 from ALB security group
-             - Allow port 80 from ALB security group
-             - Allow port 22 from SSH security group 
+Inbound Rule 
+- Allow port 443 from ALB security group
+- Allow port 80 from ALB security group
+- Allow port 22 from SSH security group 
 
 
 
